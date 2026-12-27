@@ -1,0 +1,5 @@
+- **wicket** (coming soon): a cloud-native operating system for agent swarms. It runs them, connects them, and controls what each one can reach.
+- **[microforge](https://github.com/public/microforge)**: a small git forge for teams of people and coding agents, with tests, reviews and a merge queue.
+- **[footprint](https://github.com/public/footprint)**: an evidence-based linter and static analysis tool that helps agents write better code.
+- **[pen](https://public.github.io/pen/)**: a physical media simulator and drawing application for the browser.
+- **[ducat](https://github.com/public/ducat)**: an exact, fast, typed Money type for TypeScript and Rust.
